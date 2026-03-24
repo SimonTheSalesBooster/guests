@@ -1,69 +1,63 @@
-🎙️ /guests — Derive Podcast Guests from Your Live Questions
+# Your Show Doesn't Need a Guest Pipeline. It Needs a Question Pipeline.
 
-**An AI-powered guest discovery command for Claude Code and Claude Cowork.**
+The best episodes happen when the host is already living inside the question the guest has spent years on.
 
-> The show doesn't need a guest pipeline. It needs a question pipeline. The guests follow from the questions.
-
-Built by [Strategy Sprints](https://www.strategysprints.com) — we help entrepreneurs accelerate sales.
+`/guests` scans everything you're thinking about — across 7 data sources — to find the questions most alive right now.. then works outward to the people whose life's work sits inside those questions.
 
 ---
 
-## What It Does
+## The 6-Step Analysis
 
-`/guests` scans everything you're thinking about — across 7 data sources — to find the **questions that are most alive right now**. Then it works outward to identify people in the world whose life's work sits inside those questions.
-
-The best podcast episodes happen when the host is already living inside the question the guest has spent years on. This command closes that gap.
-
-### The 6-Step Analysis
-
-| Step | What It Does |
+| Step | What Happens |
 |------|-------------|
-| **1. Extract Live Questions** | Finds the 5-10 questions most alive across all your thinking surfaces |
-| **2. Map the Question Landscape** | Traces depth, edges, and gaps for each question across all sources |
-| **3. Find the People** | Identifies Deep Practitioners, Adjacent Explorers, and Emerging Voices |
-| **4. Score & Rank** | Resonance Score (/25) across 5 dimensions with clear tiers |
-| **5. Preparation Paths** | Curiosity maps, not homework — including "the dangerous question" |
-| **6. The Meta View** | Question map, episode sequence arc, gaps, pipeline reconciliation |
+| 1. Extract Live Questions | Finds the 5-10 questions most alive across all your thinking surfaces |
+| 2. Map the Landscape | Traces depth, edges, and gaps for each question |
+| 3. Find the People | Deep Practitioners, Adjacent Explorers, Emerging Voices |
+| 4. Score & Rank | Resonance Score (/25) across 5 dimensions |
+| 5. Preparation Paths | Curiosity maps, not homework — including "the dangerous question" |
+| 6. The Meta View | Question map, episode arc, gaps, pipeline reconciliation |
 
-### Three Tiers of Guests
+## Three Tiers of Guests
 
 - **Deep Practitioners** — Decades inside the question. Their work IS the answer.
 - **Adjacent Explorers** — Same question, different domain. Vocabulary collision creates discovery.
 - **Emerging Voices** — Earlier in journey but wrestling in public with raw energy.
 
-### Resonance Score (/25)
-
-Every guest is scored across 5 dimensions:
+## Resonance Score (/25)
 
 | Dimension | What It Measures |
 |-----------|-----------------|
 | Question Alignment | Does their work intersect a Live Question? |
-| Source Depth | How much context already exists across your sources? |
+| Source Depth | How much context already exists? |
 | Energy Exchange | Would they push the host as hard as the host pushes them? |
 | Discovery Potential | Could the conversation go somewhere neither expected? |
-| Accessibility | Are they active, reachable, and do long-form? |
+| Accessibility | Active, reachable, do they do long-form? |
 
-**Book Now (21-25)** · Strong Direction (16-20) · Worth Tracking (11-15) · Not Yet (≤10)
+**Book Now (21-25)** .. Strong Direction (16-20) .. Worth Tracking (11-15) .. Not Yet (10 or below)
 
----
+## 7 Data Sources
 
-## Supported Data Sources
+Obsidian, Google Docs, Google Calendar, Gmail, Granola, Notion, Slack.
 
-| Source | What It Scans |
-|--------|--------------|
-| 🗃️ Obsidian | Daily notes, backlinks, tags, essays, context files, unresolved links |
-| 📄 Google Docs | Show prep, guest research, article drafts, strategic writing |
-| 📅 Google Calendar | Recordings, guest conversations, speaking events, conferences |
-| 📧 Gmail | Guest pitches, outreach threads, topic correspondence |
-| 🎙️ Granola | Meeting insights, shifted thinking, questions from conversations |
-| 📋 Notion | Show databases, episode logs, guest trackers, topic pipelines |
-| 💬 Slack | Team topic debates, guest suggestions, audience feedback |
+Scans daily notes, backlinks, show prep, guest research, meeting insights, topic pipelines, team debates.
 
----
+## Anti-Patterns It Blocks
 
-## Installation
+- **The Rolodex** — impressive names without question grounding
+- **The Safe Suggestion** — well-known figures who'd produce safe episodes
+- **The Energy Ignorer** — brilliant people who are flat in conversation
+- **The Audience Optimizer** — guests chosen for views instead of depth
+- **The Brief Repackager** — pipeline guests dressed up with vault language
 
-### As a Claude Code Slash Command (Global)
+## How to Use It
+
+```
+/guests              # Full scan — derives guests from all live questions
+/guests AI agents    # Focused — guests for a specific domain
+/guests trust        # Focused — who lives inside a specific question
+```
+
+### Installation
 
 ```bash
 cp guests.md ~/.claude/commands/guests.md
@@ -71,55 +65,12 @@ cp guests.md ~/.claude/commands/guests.md
 
 Then use `/guests` in any Claude Code session.
 
-### As a Claude Cowork Skill
-
-Download the `guests.skill` file and install it through Cowork's skill manager.
-
 ---
 
-## Usage
+## About
 
-```
-/guests              # Full scan — derives guests from all live questions
-/guests AI agents    # Focused — explores guests for a specific domain
-/guests trust        # Focused — finds who lives inside a specific question
-```
+Built by Simon Severino — author of *Strategy Sprints* and *Time Freedom* with Jay Abraham. Added over $2 Billion in sales to B2B clients in finance, software, and consulting.
 
----
+[Book a free Strategy Sprint call](https://www.strategysprints.com)
 
-## Anti-Patterns It Avoids
-
-The command is built to prevent common guest-booking traps:
-
-- **The Rolodex** — Impressive names without question grounding
-- **The Brief Repackager** — Pipeline guests dressed up with vault language
-- **The Safe Suggestion** — Well-known figures who'd say yes but produce safe episodes
-- **The Audience Optimizer** — Guests chosen for views instead of depth
-- **The Energy Ignorer** — Brilliant people who are flat in conversation
-
----
-
-## More Claude Skills by Strategy Sprints
-
-| Skill | What It Does |
-|-------|-------------|
-| [/revenue](https://github.com/SimonTheSalesBooster/revenue) | AI-powered revenue diagnostics — finds where money is hiding |
-| [/weekly](https://github.com/SimonTheSalesBooster/weekly) | Weekly learnings and writing prep from all your data sources |
-| [/leverage](https://github.com/SimonTheSalesBooster/leverage) | Finds skills where concentrated investment creates disproportionate breakthroughs |
-| [ClaudeSkills-SprintClub](https://github.com/SimonTheSalesBooster/ClaudeSkills-SprintClub) | Full collection of Strategy Sprints Claude skills |
-
----
-
-## About Strategy Sprints
-
-**Strategy Sprints** helps entrepreneurs accelerate sales through focused execution frameworks.
-
-- 📖 [Strategy Sprints Book](https://www.strategysprints.com/book)
-- 🎙️ [Strategy Sprints Podcast](https://www.strategysprints.com/podcast)
-- 💼 [LinkedIn](https://www.linkedin.com/in/simonseverino/)
-- 🐦 [X / Twitter](https://x.com/simonseverino)
-- 📺 [YouTube](https://www.youtube.com/@simonseverino)
-
----
-
-*Built with Claude by Strategy Sprints. Question-first guest discovery for depth-oriented shows.*
+*keep rolling, Simon & The Sprinters*
